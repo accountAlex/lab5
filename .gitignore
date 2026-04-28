@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WebDriver
+.wdm/
+chromedriver.log
+
+# Скриншоты — оставляем директорию, но не коммитим png
+# (закомментируйте, если хотите хранить эталонные скриншоты)
+# screenshots/*.png
